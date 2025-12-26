@@ -1,0 +1,6 @@
+Image=data/baboonreduced.pgm| Sigma=5| Alpha=50| H=100| Itérations=18415| Temps=36.4341s
+Image=data/baboonreduced.pgm| Sigma=5| Alpha=400| H=100| Itérations=18054| Temps=36.0748s
+Image=data/baboonreduced.pgm| Sigma=5| Alpha=5| H=100| Itérations=17932| Temps=37.1823s
+Image=data/baboonreduced.pgm| Sigma=5| Alpha=5| H=100| Itérations=17932| Temps=34.635s
+Image=data/baboonreduced.pgm| Sigma=5| Alpha=5| H=100| Itérations=17932| Temps=16.341s
+Image=data/baboonreduced.pgm| Sigma=5| Alpha=5| H=100| Itérations=17932| Temps=35.3727s
